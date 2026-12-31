@@ -23,5 +23,5 @@ Deterministic enforcement, honest limitations, reproducible benchmarks — inclu
 ---
 
 **Portfolio & writing:** [oramramllc.github.io](https://oramramllc.github.io)  
-**Contact:** [your-email@domain.com](mailto:your-email@domain.com) — or open an issue on the relevant repo.  
+**Contact:** [mnate841@gmail.com](mailto:mnate841@gmail.com) — or open an issue on the relevant repo.  
 Open to work and collaboration in agent security, runtime assurance, and model safety.
