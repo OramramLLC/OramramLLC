@@ -1,16 +1,25 @@
-## Hi there 👋
+# Nate — [TODO: Nate — one-line role, e.g. "Security engineer building deterministic guardrails for AI agents"]
 
-<!--
-**OramramLLC/OramramLLC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Complex systems can fail even when every individual component works as designed. My work starts from a parachute-rigger mindset — assume the intelligence has already failed: limit authority first, deterministic tripwires second, and verify the safeguards themselves. I wrote about this approach in [When Everything Works and You Still Die](https://oramramllc.github.io/writing/when-everything-works-and-you-still-die/).
 
-Here are some ideas to get you started:
+I build **Mellyn**, a deterministic security suite for MCP-connected AI agents. There are no LLM judges in the enforcement path — tool definitions are pinned by hash (AgBOM schema pinning), session taint is tracked monotonically once untrusted data enters context, and every decision goes into a redact-before-disk, hash-chained audit ledger for tamper-evident forensics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## The Mellyn system
+
+| Repository | Role |
+| :--- | :--- |
+| [**mellyn_security**](https://github.com/OramramLLC/mellyn_security) | Core MCP containment & runtime security suite: `stdio`/HTTP airlock proxy, AgBOM schema pinning, monotonic session taint, egress/canary scanning, and tamper-evident audit forensics. |
+| [**agent-runtime-assurance-bench**](https://github.com/OramramLLC/agent-runtime-assurance-bench) | Oracle-backed, reproducible comparative benchmark (RTAB) evaluating MCP security gateways across sealed SHA-256 evidence packs and wild-MCP cohorts. |
+| [**mellyn-guardrails**](https://github.com/OramramLLC/mellyn-guardrails) | OWASP AI-assisted coding & CI/CD security gate: secret scanning, anti-slopsquatting dependency verification, AI-targeted SAST, and hidden-Unicode instruction-file checks. |
+| [**mellyn-redteam**](https://github.com/OramramLLC/mellyn-redteam) | Adversarial evaluation, live `--mode observe` red-team scenarios, and OWASP/MITRE ATLAS conformance harness for Mellyn Airlock. |
+| [**polaris-harness**](https://github.com/OramramLLC/polaris-harness) | *(Experimental)* Coding-agent evaluation harness with 3-layer grading (functional correctness, anti-reward-hacking, and security trajectory) over Mellyn Airlock telemetry. |
+
+Deterministic enforcement, honest limitations, reproducible benchmarks — including results that don't flatter Mellyn.
+
+## Side projects
+
+- [Starwhale Stereo](https://github.com/OramramLLC/starwhale-stereo) — draw melodies in the night sky ([live demo](https://oramramllc.github.io/starwhale-stereo/))
+
+---
+
+[TODO: Nate — contact / website / what kind of work you're open to]
