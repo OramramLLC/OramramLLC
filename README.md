@@ -1,6 +1,6 @@
-# Nate — building deterministic security for AI agents
+# Nate Marmaro— building deterministic security for AI agents
 
-Complex systems can fail even when every individual component works as designed. My work starts from a parachute-rigger mindset — assume the intelligence has already failed: limit authority first, deterministic tripwires second, and verify the safeguards themselves. I wrote about this approach in [When Everything Works and You Still Die](KEEP_EXISTING_URL), and about what happens when you grade your own safeguards in [Gates Around the Machine](KEEP_EXISTING_URL).
+Complex systems can fail even when every individual component works as designed. My work starts from a parachute-rigger mindset — assume the intelligence has already failed: limit authority first, deterministic tripwires second, and verify the safeguards themselves. I wrote about this approach in [When Everything Works and You Still Die](https://oramramllc.github.io/writing/when-everything-works-and-you-still-die/), and about what happens when you grade your own safeguards in [Gates Around the Machine](https://oramramllc.github.io/writing/gates-around-the-machine/).
 
 Under **Oramram LLC**, I build **Mellyn** — a deterministic security suite for MCP-connected AI agents. There are no LLM judges in the enforcement path. Instead, Mellyn enforces hard boundaries at runtime: hashing tool schemas to catch drift, tracking untrusted data taint across a session, and logging every decision to a tamper-evident audit ledger.
 
@@ -18,7 +18,7 @@ Deterministic enforcement, honest limitations, reproducible benchmarks — inclu
 
 ## Side projects
 
-* [Starwhale Stereo](https://github.com/OramramLLC/starwhale-stereo) — draw melodies in the night sky ([live demo](KEEP_EXISTING_URL))
+* [Starwhale Stereo](https://github.com/OramramLLC/starwhale-stereo) — draw melodies in the night sky ([live demo](https://waffles350.itch.io/starwhale-stereo))
 
 ---
 
