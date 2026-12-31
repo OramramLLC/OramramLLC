@@ -1,4 +1,4 @@
-# Nate — [TODO: Nate — one-line role, e.g. "Security engineer building deterministic guardrails for AI agents"]
+# Nate — building deterministic security for AI agents
 
 Complex systems can fail even when every individual component works as designed. My work starts from a parachute-rigger mindset — assume the intelligence has already failed: limit authority first, deterministic tripwires second, and verify the safeguards themselves. I wrote about this approach in [When Everything Works and You Still Die](https://oramramllc.github.io/writing/when-everything-works-and-you-still-die/).
 
@@ -22,4 +22,4 @@ Deterministic enforcement, honest limitations, reproducible benchmarks — inclu
 
 ---
 
-[TODO: Nate — contact / website / what kind of work you're open to]
+Portfolio and writing: [oramramllc.github.io](https://oramramllc.github.io/). I'm interested in agent security, runtime assurance, and deterministic guardrails for AI systems — the best way to reach me about this work is through GitHub.
